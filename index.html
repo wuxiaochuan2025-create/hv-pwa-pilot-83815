@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./pilot.css">
+<title>幸福传声筒 · 合成试测</title>
+<main>
+  <h1>幸福传声筒</h1>
+  <p>合成试测。请只输入本次试测的一次性邀请与文字。</p>
+  <section aria-labelledby="pair-title">
+    <h2 id="pair-title">连接</h2>
+    <label for="invitation">一次性邀请</label>
+    <input id="invitation" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="4096">
+    <div class="actions">
+      <button id="pair" type="button">配对</button>
+      <button id="clear" type="button">清除邀请</button>
+      <button id="resume" type="button">恢复连接</button>
+    </div>
+  </section>
+  <section aria-labelledby="message-title">
+    <h2 id="message-title">合成消息</h2>
+    <label for="draft">要发送的文字</label>
+    <input id="draft" type="text" maxlength="280">
+    <div class="actions">
+      <button id="send" type="button" disabled>发送</button>
+      <button id="query" type="button" disabled>查询</button>
+      <button id="subscribe" type="button" disabled>订阅通知</button>
+    </div>
+    <ul id="messages" aria-label="合成消息记录"></ul>
+  </section>
+  <output id="status" role="status" aria-live="polite"></output>
+</main>
+<script src="./config.js" defer></script><script src="./mqtt.js" defer></script><script src="./client.js" defer></script>
+</html>
